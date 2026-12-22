@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Local environments
+.venv/
+venv/
+
+# Recordings and temporary media
+*.mp4
+*.wav
+*.log
+*.saving.mp4
+*.mux.mp4
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
